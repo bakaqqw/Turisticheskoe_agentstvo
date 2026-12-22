@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Информационная система для туристического агентства</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body>
+<main><section id="login"><div class="brand">Турагентство</div><h1>Вход для сотрудников</h1><form id="credentials">
+<label>Логин<input name="username" autocomplete="username" required></label>
+<label>Пароль<input name="password" type="password" autocomplete="current-password" required></label>
+<button>Войти</button></form></section>
+<section id="directory" hidden>
+  <aside id="sidebar">
+    <div class="brand">Турагентство</div>
+    <nav aria-label="Разделы"></nav>
+    <div class="session">
+      <strong id="employee"></strong>
+      <span id="role"></span>
+      <button id="logout" aria-label="Выйти" data-icon="logout">Выйти</button>
+    </div>
+  </aside>
+  <div class="workspace">
+    <button id="menu" aria-label="Меню" data-icon="menu" aria-controls="sidebar" aria-expanded="false">Меню</button>
+    <div id="view"></div>
+  </div>
+</section>
+<p id="message" role="alert"></p></main>
+<dialog><form id="edit"><h2></h2><div id="fields"></div><p id="error" role="alert"></p>
+<button>Сохранить</button> <button type="button" id="close">Закрыть</button></form></dialog>
+</body></html>
